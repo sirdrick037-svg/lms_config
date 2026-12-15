@@ -27,10 +27,7 @@ SECRET_KEY = config('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', default=False, cast=bool)
 
-ALLOWED_HOSTS = config(
-    'ALLOWED_HOSTS',
-    default='localhost,127.0.0.1,lms-config.onrender.com',
-).split(',')
+ALLOWED_HOSTS = ['lms-config.onrender.com']
 
 # Application definition
 
@@ -214,6 +211,7 @@ MPESA_SHORTCODE = config("MPESA_SHORTCODE")
 MPESA_PASSKEY = config("MPESA_PASSKEY")
 
 MPESA_CALLBACK_URL = config("MPESA_CALLBACK_URL")
+
 
 
 CORS_ALLOWED_ORIGINS = [
