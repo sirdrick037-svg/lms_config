@@ -173,3 +173,18 @@ cython_debug/
 #.idea/
 
 # End of https://www.toptal.com/developers/gitignore/api/django
+
+# Database backups
+*.dump
+*.sqlite3
+*.db
+
+# User data and database exports
+users_to_import.json
+users_to_import_safe.json
+database_inventory.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
